@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Ahmed Al-Tamimi 👋</h1>
 
-<!--
-**AhmedALtamimiDev26/AhmedAlTamimiDev26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Information Security Student | Future Cybersecurity Specialist</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Passionate about technology, programming, and cybersecurity.
+  Always learning and building new skills.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Information Security Student.
+- 🔐 Interested in Cybersecurity and Information Security.
+- 💻 Learning Software Development and Programming.
+- 🚀 Exploring new technologies and building practical projects.
+- 📚 Focused on continuous learning and self-development.
+
+## 🛠️ Technical Skills
+
+- **Programming Languages:** Java, C++, Python
+- **Interests:** Cybersecurity, Network Security, Software Development
+- **Tools:** Git, GitHub, Visual Studio Code
+
+## 📂 My Projects
+
+- Business Management & Expense Tracking System using Python.
+- Java Object-Oriented Programming Projects.
+- C++ Programming Projects.
+
+## 🎯 My Goals
+
+To strengthen my technical knowledge, improve my programming skills, and grow in the field of cybersecurity.
+
+---
+
+<h3 align="center">Learning Today, Building Tomorrow 🚀</h3>
